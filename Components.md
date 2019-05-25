@@ -13,13 +13,12 @@ Both the `Network Stream` and `Playback Stream` components are stream sources an
 * Streams can only be recorded in play mode and are not available for immediate playback. The recorded streams are processed and saved to the playback buffer when exiting play mode.
 
 ### Network Stream
-
 A network-based stream source. Sets up a listen server on the given port to which `Client`s connect.
-`Playback Stream`
 
+### Playback Stream
 Reads tracking data from a `Playback Data` asset and updates a `Stream Reader`.
 
-### Stream Reader
+## Stream Reader
 
 This is the core component responsible for processing the stream data from the stream source(s) to be used by connected controllers, such as the `Blend Shape Controller` and the `Character Rig Controller`.
 

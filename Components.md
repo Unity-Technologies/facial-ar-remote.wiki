@@ -1,5 +1,3 @@
-# Components
-
 Several key components act as the hub for using the **AR Face Capture** package in the editor. They are responsible for processing the stream data from the stream source(s) to be used by the connected controllers responsible for driving face movement on a character rig.
 
 There is also a `AR Face Capture Window` that is used to control the device connection, and record & playback captured streams to a character. You are also able to “bake” a stream to a character by creating an animation clip that can be used in the animator or timeline.
